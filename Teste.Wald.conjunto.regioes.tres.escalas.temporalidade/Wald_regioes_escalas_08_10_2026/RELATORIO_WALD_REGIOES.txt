@@ -1,0 +1,33 @@
+﻿TESTE DE WALD CONJUNTO DAS REGIÕES NAS TRÊS ESCALAS — PNCP 08/10/2026
+Base: C:\Users\jviei\Downloads\Dados.contratacoes.Uniao.Munic_conc.pregao_2022.2025_08.10.2026_corrigida.xlsx
+Amostra: 330,090 contratações; 4,885 municípios
+Modelo: municipal ampliado (F_CONTROLES), OLS com erro-padrão clusterizado por município.
+H0: Centro-Oeste = Nordeste = Norte = Sudeste = 0 (Sul como referência).
+
+[Dias]
+  Centro-Oeste   coef =  -1.005721   EP cluster =  3.394781
+  Nordeste       coef =   1.870922   EP cluster =  4.776497
+  Norte          coef =   3.001757   EP cluster =  4.370710
+  Sudeste        coef =   4.484679   EP cluster =  3.587854
+  Wald Chi2(4) = 4.225935; p = 0.376291511
+  F(4,4884) = 1.056484; p = 0.376414442
+
+[ln(1 + Temporalidade)]
+  Centro-Oeste   coef =   0.067178   EP cluster =  0.034923
+  Nordeste       coef =   0.074467   EP cluster =  0.043685
+  Norte          coef =   0.108775   EP cluster =  0.043267
+  Sudeste        coef =   0.106579   EP cluster =  0.030677
+  Wald Chi2(4) = 13.900983; p = 0.00761787671
+  F(4,4884) = 3.475246; p = 0.00767436876
+
+[Winsorizada a 1%]
+  Centro-Oeste   coef =   0.525036   EP cluster =  2.865340
+  Nordeste       coef =   3.246225   EP cluster =  3.897020
+  Norte          coef =   4.281777   EP cluster =  3.607628
+  Sudeste        coef =   4.976364   EP cluster =  2.759511
+  Wald Chi2(4) = 4.994834; p = 0.287827978
+  F(4,4884) = 1.248708; p = 0.287985284
+
+A estatística Wald usa a matriz de covariância clusterizada do próprio ajuste.
+Na escala logarítmica, os coeficientes indicam diferenças aproximadamente proporcionais:
+100 x [exp(b) - 1] por cento em relação ao Sul.

@@ -1,0 +1,97 @@
+{
+  "arquivo": "C:\\Users\\jviei\\Downloads\\Dados.contratacoes.Uniao.Munic_conc.pregao_2022.2025_08.10.2026_corrigida.xlsx",
+  "executado_em": "2026-10-17T20:43:41",
+  "amostra": {
+    "observacoes": 330090,
+    "municipios": 4885
+  },
+  "resultados": {
+    "temporalidade_modelo": {
+      "termos": [
+        "regiao_modeloCentro-Oeste",
+        "regiao_modeloNordeste",
+        "regiao_modeloNorte",
+        "regiao_modeloSudeste"
+      ],
+      "coeficientes": [
+        -1.0057207405080177,
+        1.8709220575384649,
+        3.0017569628763567,
+        4.484678827793111
+      ],
+      "erros_padrao": [
+        3.3947811685469524,
+        4.776496745439942,
+        4.370710190231029,
+        3.587853742338692
+      ],
+      "wald_chi2": 4.225935268086188,
+      "gl": 4,
+      "p_chi2": 0.37629151141282224,
+      "F": 1.056483817021547,
+      "gl_denominador": 4884,
+      "p_F": 0.3764144416769194,
+      "n": 330090,
+      "clusters": 4885,
+      "avisos": []
+    },
+    "temporalidade_log": {
+      "termos": [
+        "regiao_modeloCentro-Oeste",
+        "regiao_modeloNordeste",
+        "regiao_modeloNorte",
+        "regiao_modeloSudeste"
+      ],
+      "coeficientes": [
+        0.06717814925199406,
+        0.07446652885860061,
+        0.1087754590863832,
+        0.10657894702722004
+      ],
+      "erros_padrao": [
+        0.03492294008817137,
+        0.04368517108015353,
+        0.04326684776320743,
+        0.030676787636577385
+      ],
+      "wald_chi2": 13.900982648485602,
+      "gl": 4,
+      "p_chi2": 0.007617876705427961,
+      "F": 3.4752456621214005,
+      "gl_denominador": 4884,
+      "p_F": 0.00767436875778805,
+      "n": 330090,
+      "clusters": 4885,
+      "avisos": []
+    },
+    "temporalidade_winsor_1": {
+      "termos": [
+        "regiao_modeloCentro-Oeste",
+        "regiao_modeloNordeste",
+        "regiao_modeloNorte",
+        "regiao_modeloSudeste"
+      ],
+      "coeficientes": [
+        0.5250360154041971,
+        3.246225322084797,
+        4.281776805979462,
+        4.976364111289087
+      ],
+      "erros_padrao": [
+        2.8653397784942576,
+        3.8970198296610397,
+        3.6076281057447344,
+        2.7595107117388196
+      ],
+      "wald_chi2": 4.99483391936641,
+      "gl": 4,
+      "p_chi2": 0.28782797821290523,
+      "F": 1.2487084798416026,
+      "gl_denominador": 4884,
+      "p_F": 0.28798528354060887,
+      "n": 330090,
+      "clusters": 4885,
+      "avisos": []
+    }
+  }
+}
