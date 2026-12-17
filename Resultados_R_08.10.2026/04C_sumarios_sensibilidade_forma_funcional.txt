@@ -1,0 +1,72 @@
+ANÁLISE DE SENSIBILIDADE DA FORMA FUNCIONAL 
+
+Quantidade de modelos estimados: 2 
+
+
+============================================================
+Modelo original clusterizado 
+============================================================
+
+OLS estimation, Dep. Var.: temporalidade_modelo
+Observations: 330,090
+Standard-errors: Clustered (codigo_municipio_modelo) 
+                           Estimate Std. Error    t value   Pr(>|t|)    
+(Intercept)                48.16536   9.542944   5.047223 4.6456e-07 ***
+ano_modelo2023             11.51432  10.159893   1.133311 2.5714e-01    
+ano_modelo2024              1.46868   9.218535   0.159318 8.7342e-01    
+ano_modelo2025             -6.78165   9.213501  -0.736056 4.6173e-01    
+pregao_modelo             -10.59305   0.958037 -11.057039  < 2.2e-16 ***
+regiao_modeloCentro-Oeste  -1.00572   3.394781  -0.296255 7.6705e-01    
+regiao_modeloNordeste       1.87092   4.776497   0.391693 6.9530e-01    
+regiao_modeloNorte          3.00176   4.370710   0.686789 4.9225e-01    
+regiao_modeloSudeste        4.48468   3.587854   1.249961 2.1137e-01    
+i_gem_inct_z               -3.44491   1.661449  -2.073439 3.8184e-02 *  
+i_gm_cfa_z                 -1.45970   1.089818  -1.339398 1.8050e-01    
+populacao_modelo2           5.40003   2.368069   2.280352 2.2630e-02 *  
+populacao_modelo3           9.32778   2.624640   3.553927 3.8311e-04 ***
+populacao_modelo4          16.23585   3.040394   5.340048 9.7134e-08 ***
+populacao_modelo5          23.91472   4.281809   5.585192 2.4609e-08 ***
+populacao_modelo6          31.63407   4.537365   6.971905 3.5433e-12 ***
+populacao_modelo7          45.25193  11.673488   3.876471 1.0737e-04 ***
+pib_per_capta_log_z        -2.42322   1.067590  -2.269806 2.3263e-02 *  
+idh_z                      -1.88637   2.168731  -0.869805 3.8445e-01    
+... 1 variable was removed because of collinearity (populacao_modelo-)
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 70.2   Adj. R2: 0.027779
+
+============================================================
+Modelo não linear clusterizado 
+============================================================
+
+OLS estimation, Dep. Var.: temporalidade_modelo
+Observations: 330,090
+Standard-errors: Clustered (codigo_municipio_modelo) 
+                              Estimate Std. Error    t value   Pr(>|t|)    
+(Intercept)                  48.794588   9.543865   5.112665 3.2978e-07 ***
+ano_modelo2023               11.645996  10.145411   1.147908 2.5106e-01    
+ano_modelo2024                1.407907   9.214021   0.152800 8.7856e-01    
+ano_modelo2025               -6.872024   9.208824  -0.746243 4.5556e-01    
+pregao_modelo               -10.566177   0.966632 -10.930921  < 2.2e-16 ***
+regiao_modeloCentro-Oeste    -1.541615   3.222762  -0.478352 6.3242e-01    
+regiao_modeloNordeste         1.006795   5.077004   0.198305 8.4281e-01    
+regiao_modeloNorte            3.500079   4.566814   0.766416 4.4347e-01    
+regiao_modeloSudeste          4.065655   3.598934   1.129683 2.5867e-01    
+i_gem_inct_z                 -3.625469   1.954465  -1.854967 6.3661e-02 .  
+I(I(i_gem_inct_z^2))         -0.403532   0.858136  -0.470242 6.3820e-01    
+i_gm_cfa_z                   -1.814801   1.241881  -1.461333 1.4399e-01    
+I(I(i_gm_cfa_z^2))           -0.512102   0.513900  -0.996501 3.1906e-01    
+populacao_modelo2             5.224198   2.356433   2.216994 2.6669e-02 *  
+populacao_modelo3             9.103544   2.591728   3.512538 4.4787e-04 ***
+populacao_modelo4            16.088975   2.865249   5.615211 2.0718e-08 ***
+populacao_modelo5            23.794453   4.192296   5.675757 1.4605e-08 ***
+populacao_modelo6            31.912387   4.487554   7.111309 1.3158e-12 ***
+populacao_modelo7            46.600374  11.175206   4.169979 3.0991e-05 ***
+pib_per_capta_log_z          -3.137099   1.228305  -2.554007 1.0679e-02 *  
+I(I(pib_per_capta_log_z^2))   0.816717   0.461283   1.770534 7.6701e-02 .  
+idh_z                        -1.288795   2.737269  -0.470832 6.3778e-01    
+I(I(idh_z^2))                -0.203168   1.150546  -0.176584 8.5984e-01    
+... 1 variable was removed because of collinearity (populacao_modelo-)
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 70.2   Adj. R2: 0.028121

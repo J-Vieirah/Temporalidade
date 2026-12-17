@@ -1,0 +1,75 @@
+MODELOS COMPLEMENTARES DE ECONOMICIDADE 
+
+Quantidade de modelos estimados: 3 
+
+
+============================================================
+Economicidade cluster municipal 
+============================================================
+
+OLS estimation, Dep. Var.: economicidade_winsor_1
+Observations: 321,380
+Standard-errors: Clustered (codigo_municipio_modelo) 
+                           Estimate Std. Error   t value   Pr(>|t|)    
+(Intercept)               13.005957   0.758972 17.136280  < 2.2e-16 ***
+ano_modelo2023             2.531916   0.846165  2.992226 2.7834e-03 ** 
+ano_modelo2024             1.813233   0.743895  2.437484 1.4826e-02 *  
+ano_modelo2025             1.986385   0.741200  2.679958 7.3880e-03 ** 
+pregao_modelo             14.242168   0.179314 79.425850  < 2.2e-16 ***
+regiao_modeloCentro-Oeste  2.895853   0.374961  7.723077 1.3699e-14 ***
+regiao_modeloNordeste     -0.087582   0.324008 -0.270308 7.8694e-01    
+regiao_modeloNorte         0.184768   0.582912  0.316975 7.5128e-01    
+regiao_modeloSudeste       3.880020   0.272229 14.252761  < 2.2e-16 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 22.3   Adj. R2: 0.054694
+
+============================================================
+Economicidade efeitos fixos 
+============================================================
+
+OLS estimation, Dep. Var.: economicidade_winsor_1
+Observations: 321,116
+Fixed-effects: codigo_municipio_modelo: 4,595
+Standard-errors: Clustered (codigo_municipio_modelo) 
+                Estimate Std. Error   t value  Pr(>|t|)    
+ano_modelo2023  0.974369   0.908245  1.072805   0.28341    
+ano_modelo2024  0.524391   0.865903  0.605600   0.54481    
+ano_modelo2025  0.727975   0.862922  0.843616   0.39893    
+pregao_modelo  13.821227   0.179179 77.136378 < 2.2e-16 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 21.6     Adj. R2: 0.094959
+             Within R2: 0.040692
+
+============================================================
+Economicidade controles cluster municipal 
+============================================================
+
+OLS estimation, Dep. Var.: economicidade_winsor_1
+Observations: 321,380
+Standard-errors: Clustered (codigo_municipio_modelo) 
+                           Estimate Std. Error   t value   Pr(>|t|)    
+(Intercept)               12.192861   0.810677 15.040354  < 2.2e-16 ***
+ano_modelo2023             1.854628   0.848132  2.186720 2.8810e-02 *  
+ano_modelo2024             1.304913   0.752351  1.734447 8.2902e-02 .  
+ano_modelo2025             1.532307   0.750476  2.041780 4.1227e-02 *  
+pregao_modelo             14.067119   0.181146 77.656434  < 2.2e-16 ***
+regiao_modeloCentro-Oeste  3.123796   0.403470  7.742322 1.1798e-14 ***
+regiao_modeloNordeste      1.745498   0.505805  3.450928 5.6342e-04 ***
+regiao_modeloNorte         1.565542   0.630819  2.481760 1.3107e-02 *  
+regiao_modeloSudeste       3.672624   0.290580 12.638940  < 2.2e-16 ***
+i_gem_inct_z               0.077388   0.196059  0.394716 6.9307e-01    
+i_gm_cfa_z                -0.122218   0.133582 -0.914931 3.6027e-01    
+populacao_modelo2          0.874850   0.364393  2.400844 1.6395e-02 *  
+populacao_modelo3          1.310113   0.359862  3.640601 2.7483e-04 ***
+populacao_modelo4          0.988078   0.395326  2.499402 1.2473e-02 *  
+populacao_modelo5          0.996839   0.528014  1.887904 5.9098e-02 .  
+populacao_modelo6          2.012438   0.562208  3.579527 3.4758e-04 ***
+populacao_modelo7          0.876352   0.962535  0.910462 3.6262e-01    
+pib_per_capta_log_z        0.093531   0.144869  0.645622 5.1855e-01    
+idh_z                      1.068804   0.219359  4.872391 1.1376e-06 ***
+... 1 variable was removed because of collinearity (populacao_modelo-)
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 22.2   Adj. R2: 0.057037

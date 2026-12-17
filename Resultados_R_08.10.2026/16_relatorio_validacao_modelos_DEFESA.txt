@@ -1,0 +1,60 @@
+RELATÓRIO DE VALIDAÇÃO FINAL DOS MODELOS - PNCP - VERSÃO DEFESA
+
+Arquivo analisado: C:/Users/jviei/Downloads/Validacao.08.10.2026_R/Dados.contratacoes.Uniao.Munic_conc.pregao_2022.2025_08.10.2026_corrigida.xlsx
+Observações totais: 386535
+Variáveis totais: 63
+
+1. Estatística descritiva
+Foram geradas estatísticas descritivas completas, incluindo n, média, mediana, desvio padrão, mínimo, máximo, percentis, assimetria e curtose.
+
+2. Tabelas por grupos
+Foram geradas tabelas por União/Municípios, Região, Pregão/não Pregão e faixa populacional.
+
+3. Correlação
+Foi calculada matriz de correlação de Spearman como principal. A matriz de Pearson foi gerada como complemento.
+
+4. Testes de diferença
+Foram realizados testes Mann-Whitney para União versus Municípios e Pregão versus não Pregão.
+Foram realizados testes Kruskal-Wallis para Região, Ano e Faixa Populacional.
+
+5. Diagnósticos econométricos
+Foram realizados VIF, Breusch-Pagan, RESET e teste de Hausman diagnóstico para FE x RE.
+Como o RESET indicou possível inadequação da forma funcional das especificações lineares iniciais, foram estimadas análises adicionais de sensibilidade com termos quadráticos para as variáveis contínuas e interação entre Pregão e faixa populacional.
+Também foi estimado modelo não linear com erros clusterizados por município, e a estabilidade do coeficiente do Pregão foi comparada entre as especificações original e alternativa.
+
+6. Modelos comparativos
+Foram estimados modelos OLS robustos, modelos com cluster, efeitos fixos municipais, robustez com log e robustez com winsorização.
+
+7. Controles municipais adicionados
+O i_GeM.INCT substitui o antigo i_EGM. O i_GM.CFA foi preservado. Ambos foram padronizados por z-score na base municipal.
+A faixa populacional foi tratada como variável categórica. O PIB per capita foi convertido para log(1 + PIB per capita) e padronizado por z-score. O IDH foi padronizado por z-score.
+Os controles municipais foram usados em modelos municipais complementares e no modelo multinível.
+
+8. Multinível
+Foram estimados, quando possível, um modelo multinível nulo e um modelo multinível completo com controles municipais. O ICC foi calculado para avaliar a proporção da variância atribuível ao nível municipal.
+
+9. Economicidade
+A Economicidade foi tratada como análise complementar. A variável utilizada nos modelos foi recalculada a partir dos valores estimado e homologado.
+Foram considerados válidos somente registros com valor estimado estritamente positivo, valor homologado não negativo e valor homologado não superior ao valor estimado.
+Registros incompatíveis com essas condições foram preservados na base geral, mas classificados como ausentes apenas para fins da variável Economicidade.
+Foram geradas tabela de auditoria dos registros inválidos, estatísticas descritivas, winsorização e modelos complementares.
+
+10. Observação metodológica importante
+As variáveis municipais agregadas, por serem em regra invariantes no tempo dentro do município, não são estimadas diretamente no modelo de efeitos fixos municipal. Elas são exploradas nos modelos municipais com cluster e no modelo multinível.
+
+Arquivos principais:
+00_lista_variaveis_base.xlsx
+00_colunas_usadas_pelo_script.xlsx
+01_tabelas_validacao_modelo_DEFESA.xlsx
+02_modelos_comparativos_temporalidade.html
+02B_modelos_controles_municipais_temporalidade.html
+02C_sensibilidade_forma_funcional.html
+03_modelos_economicidade_complementar.html
+04_sumarios_modelos_temporalidade.txt
+04B_sumarios_controles_municipais_temporalidade.txt
+04C_sumarios_sensibilidade_forma_funcional.txt
+05_modelo_multinivel_icc.txt
+06_diagnosticos_vif_bp_reset_hausman.txt
+07_sumarios_economicidade.txt
+
+Resultados salvos em: C:/Users/jviei/Downloads/Validacao.08.10.2026_R/Resultados_R_PNCP_DEFESA_INCT_IDH_PIB

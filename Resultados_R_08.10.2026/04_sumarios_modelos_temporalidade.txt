@@ -1,0 +1,136 @@
+MODELOS COMPARATIVOS - TEMPORALIDADE 
+
+Quantidade de modelos estimados: 7 
+
+
+============================================================
+OLS robusto geral 
+============================================================
+
+OLS estimation, Dep. Var.: temporalidade_modelo
+Observations: 386,535
+Standard-errors: Heteroskedasticity-robust 
+                 Estimate Std. Error    t value  Pr(>|t|)    
+(Intercept)      57.68592   4.611425  12.509347 < 2.2e-16 ***
+ano_modelo2023    7.89993   4.635133   1.704358  0.088315 .  
+ano_modelo2024    4.03754   4.590229   0.879594  0.379080    
+ano_modelo2025   -2.83090   4.587184  -0.617132  0.537148    
+municipio_dummy   8.97730   0.258542  34.722817 < 2.2e-16 ***
+pregao_modelo   -11.55812   0.343608 -33.637554 < 2.2e-16 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 68.1   Adj. R2: 0.008022
+
+============================================================
+Cluster geral Município/CNPJ 
+============================================================
+
+OLS estimation, Dep. Var.: temporalidade_modelo
+Observations: 386,535
+Standard-errors: Clustered (cluster_geral) 
+                 Estimate Std. Error    t value   Pr(>|t|)    
+(Intercept)      57.68592    9.38003   6.149867 8.2970e-10 ***
+ano_modelo2023    7.89993    9.40905   0.839610 4.0116e-01    
+ano_modelo2024    4.03754    9.14032   0.441729 6.5870e-01    
+ano_modelo2025   -2.83090    9.09630  -0.311214 7.5565e-01    
+municipio_dummy   8.97730    2.14920   4.177037 2.9987e-05 ***
+pregao_modelo   -11.55812    1.10882 -10.423794  < 2.2e-16 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 68.1   Adj. R2: 0.008022
+
+============================================================
+Municípios OLS robusto 
+============================================================
+
+OLS estimation, Dep. Var.: temporalidade_modelo
+Observations: 330,090
+Standard-errors: Heteroskedasticity-robust 
+                           Estimate Std. Error    t value   Pr(>|t|)    
+(Intercept)                57.44745   4.690074  12.248729  < 2.2e-16 ***
+ano_modelo2023             15.52140   4.774930   3.250603 1.1517e-03 ** 
+ano_modelo2024              4.28838   4.683148   0.915705 3.5982e-01    
+ano_modelo2025             -3.98191   4.678401  -0.851126 3.9470e-01    
+pregao_modelo             -10.03603   0.349589 -28.708082  < 2.2e-16 ***
+regiao_modeloCentro-Oeste   3.21625   0.436726   7.364462 1.7827e-13 ***
+regiao_modeloNordeste      14.71836   0.385659  38.164126  < 2.2e-16 ***
+regiao_modeloNorte         14.06511   0.607614  23.148113  < 2.2e-16 ***
+regiao_modeloSudeste       11.43880   0.292037  39.169014  < 2.2e-16 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 70.7   Adj. R2: 0.013665
+
+============================================================
+Municípios cluster municipal 
+============================================================
+
+OLS estimation, Dep. Var.: temporalidade_modelo
+Observations: 330,090
+Standard-errors: Clustered (codigo_municipio_modelo) 
+                           Estimate Std. Error   t value   Pr(>|t|)    
+(Intercept)                57.44745    9.35185  6.142897 8.7456e-10 ***
+ano_modelo2023             15.52140    9.98966  1.553747 1.2031e-01    
+ano_modelo2024              4.28838    9.28217  0.462002 6.4410e-01    
+ano_modelo2025             -3.98191    9.23053 -0.431385 6.6621e-01    
+pregao_modelo             -10.03603    1.05846 -9.481767  < 2.2e-16 ***
+regiao_modeloCentro-Oeste   3.21625    2.96334  1.085347 2.7782e-01    
+regiao_modeloNordeste      14.71836    2.94649  4.995213 6.0820e-07 ***
+regiao_modeloNorte         14.06511    3.23920  4.342160 1.4394e-05 ***
+regiao_modeloSudeste       11.43880    2.69843  4.239057 2.2860e-05 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 70.7   Adj. R2: 0.013665
+
+============================================================
+Municípios efeitos fixos 
+============================================================
+
+OLS estimation, Dep. Var.: temporalidade_modelo
+Observations: 329,824
+Fixed-effects: codigo_municipio_modelo: 4,619
+Standard-errors: Clustered (codigo_municipio_modelo) 
+                Estimate Std. Error    t value  Pr(>|t|)    
+ano_modelo2023  27.38936  10.234839   2.676090  0.007475 ** 
+ano_modelo2024  13.28222   9.371448   1.417307  0.156461    
+ano_modelo2025   3.86837   9.338530   0.414238  0.678719    
+pregao_modelo  -12.81794   0.651108 -19.686338 < 2.2e-16 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 58.9     Adj. R2: 0.305413
+             Within R2: 0.013721
+
+============================================================
+Robustez log 
+============================================================
+
+OLS estimation, Dep. Var.: temporalidade_log
+Observations: 386,535
+Standard-errors: Heteroskedasticity-robust 
+                 Estimate Std. Error   t value  Pr(>|t|)    
+(Intercept)      3.394478   0.024836 136.67774 < 2.2e-16 ***
+ano_modelo2023   0.504547   0.024910  20.25494 < 2.2e-16 ***
+ano_modelo2024   0.514637   0.024431  21.06466 < 2.2e-16 ***
+ano_modelo2025   0.513978   0.024402  21.06266 < 2.2e-16 ***
+municipio_dummy  0.027725   0.003039   9.12304 < 2.2e-16 ***
+pregao_modelo   -0.254332   0.003530 -72.05462 < 2.2e-16 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.728823   Adj. R2: 0.014862
+
+============================================================
+Robustez winsor 1% 
+============================================================
+
+OLS estimation, Dep. Var.: temporalidade_winsor_1
+Observations: 386,535
+Standard-errors: Heteroskedasticity-robust 
+                 Estimate Std. Error   t value   Pr(>|t|)    
+(Intercept)      43.89046   2.132245  20.58416  < 2.2e-16 ***
+ano_modelo2023   17.51795   2.140356   8.18460 2.7404e-16 ***
+ano_modelo2024   17.28132   2.101963   8.22151  < 2.2e-16 ***
+ano_modelo2025   12.51709   2.098060   5.96603 2.4330e-09 ***
+municipio_dummy   7.30835   0.222175  32.89460  < 2.2e-16 ***
+pregao_modelo   -11.73269   0.303513 -38.65624  < 2.2e-16 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 58.5   Adj. R2: 0.008219

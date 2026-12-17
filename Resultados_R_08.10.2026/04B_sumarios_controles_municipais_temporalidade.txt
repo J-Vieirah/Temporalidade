@@ -1,0 +1,132 @@
+MODELOS MUNICIPAIS COM CONTROLES - TEMPORALIDADE 
+
+Quantidade de modelos estimados: 4 
+
+
+============================================================
+Municípios controles OLS robusto 
+============================================================
+
+OLS estimation, Dep. Var.: temporalidade_modelo
+Observations: 330,090
+Standard-errors: Heteroskedasticity-robust 
+                           Estimate Std. Error    t value   Pr(>|t|)    
+(Intercept)                48.16536   4.735932  10.170196  < 2.2e-16 ***
+ano_modelo2023             11.51432   4.779230   2.409242 1.5986e-02 *  
+ano_modelo2024              1.46868   4.685459   0.313455 7.5394e-01    
+ano_modelo2025             -6.78165   4.681693  -1.448546 1.4747e-01    
+pregao_modelo             -10.59305   0.347406 -30.491825  < 2.2e-16 ***
+regiao_modeloCentro-Oeste  -1.00572   0.487920  -2.061240 3.9281e-02 *  
+regiao_modeloNordeste       1.87092   0.624855   2.994169 2.7521e-03 ** 
+regiao_modeloNorte          3.00176   0.729888   4.112625 3.9128e-05 ***
+regiao_modeloSudeste        4.48468   0.340306  13.178355  < 2.2e-16 ***
+i_gem_inct_z               -3.44491   0.234922 -14.664100  < 2.2e-16 ***
+i_gm_cfa_z                 -1.45970   0.163792  -8.911941  < 2.2e-16 ***
+populacao_modelo2           5.40003   0.489671  11.027878  < 2.2e-16 ***
+populacao_modelo3           9.32778   0.484129  19.267119  < 2.2e-16 ***
+populacao_modelo4          16.23585   0.495961  32.736150  < 2.2e-16 ***
+populacao_modelo5          23.91472   0.638235  37.470095  < 2.2e-16 ***
+populacao_modelo6          31.63407   0.648347  48.791857  < 2.2e-16 ***
+populacao_modelo7          45.25193   0.967822  46.756452  < 2.2e-16 ***
+pib_per_capta_log_z        -2.42322   0.169315 -14.311932  < 2.2e-16 ***
+idh_z                      -1.88637   0.313432  -6.018433 1.7630e-09 ***
+... 1 variable was removed because of collinearity (populacao_modelo-)
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 70.2   Adj. R2: 0.027779
+
+============================================================
+Municípios controles cluster municipal 
+============================================================
+
+OLS estimation, Dep. Var.: temporalidade_modelo
+Observations: 330,090
+Standard-errors: Clustered (codigo_municipio_modelo) 
+                           Estimate Std. Error    t value   Pr(>|t|)    
+(Intercept)                48.16536   9.542944   5.047223 4.6456e-07 ***
+ano_modelo2023             11.51432  10.159893   1.133311 2.5714e-01    
+ano_modelo2024              1.46868   9.218535   0.159318 8.7342e-01    
+ano_modelo2025             -6.78165   9.213501  -0.736056 4.6173e-01    
+pregao_modelo             -10.59305   0.958037 -11.057039  < 2.2e-16 ***
+regiao_modeloCentro-Oeste  -1.00572   3.394781  -0.296255 7.6705e-01    
+regiao_modeloNordeste       1.87092   4.776497   0.391693 6.9530e-01    
+regiao_modeloNorte          3.00176   4.370710   0.686789 4.9225e-01    
+regiao_modeloSudeste        4.48468   3.587854   1.249961 2.1137e-01    
+i_gem_inct_z               -3.44491   1.661449  -2.073439 3.8184e-02 *  
+i_gm_cfa_z                 -1.45970   1.089818  -1.339398 1.8050e-01    
+populacao_modelo2           5.40003   2.368069   2.280352 2.2630e-02 *  
+populacao_modelo3           9.32778   2.624640   3.553927 3.8311e-04 ***
+populacao_modelo4          16.23585   3.040394   5.340048 9.7134e-08 ***
+populacao_modelo5          23.91472   4.281809   5.585192 2.4609e-08 ***
+populacao_modelo6          31.63407   4.537365   6.971905 3.5433e-12 ***
+populacao_modelo7          45.25193  11.673488   3.876471 1.0737e-04 ***
+pib_per_capta_log_z        -2.42322   1.067590  -2.269806 2.3263e-02 *  
+idh_z                      -1.88637   2.168731  -0.869805 3.8445e-01    
+... 1 variable was removed because of collinearity (populacao_modelo-)
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 70.2   Adj. R2: 0.027779
+
+============================================================
+Municípios controles log 
+============================================================
+
+OLS estimation, Dep. Var.: temporalidade_log
+Observations: 330,090
+Standard-errors: Heteroskedasticity-robust 
+                           Estimate Std. Error   t value   Pr(>|t|)    
+(Intercept)                3.138250   0.025506 123.03838  < 2.2e-16 ***
+ano_modelo2023             0.517205   0.025851  20.00736  < 2.2e-16 ***
+ano_modelo2024             0.467789   0.025001  18.71095  < 2.2e-16 ***
+ano_modelo2025             0.457278   0.024968  18.31432  < 2.2e-16 ***
+pregao_modelo             -0.258237   0.003530 -73.15968  < 2.2e-16 ***
+regiao_modeloCentro-Oeste  0.067178   0.005634  11.92460  < 2.2e-16 ***
+regiao_modeloNordeste      0.074467   0.006002  12.40767  < 2.2e-16 ***
+regiao_modeloNorte         0.108775   0.007321  14.85868  < 2.2e-16 ***
+regiao_modeloSudeste       0.106579   0.003318  32.12621  < 2.2e-16 ***
+i_gem_inct_z              -0.019189   0.002364  -8.11801 4.7551e-16 ***
+i_gm_cfa_z                -0.028144   0.001680 -16.75164  < 2.2e-16 ***
+populacao_modelo2          0.080053   0.005431  14.74045  < 2.2e-16 ***
+populacao_modelo3          0.146617   0.005298  27.67255  < 2.2e-16 ***
+populacao_modelo4          0.248964   0.005344  46.58750  < 2.2e-16 ***
+populacao_modelo5          0.335199   0.006498  51.58721  < 2.2e-16 ***
+populacao_modelo6          0.477712   0.006808  70.17040  < 2.2e-16 ***
+populacao_modelo7          0.607033   0.009174  66.16975  < 2.2e-16 ***
+pib_per_capta_log_z       -0.019123   0.001812 -10.55396  < 2.2e-16 ***
+idh_z                     -0.018847   0.002946  -6.39742 1.5823e-10 ***
+... 1 variable was removed because of collinearity (populacao_modelo-)
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.726559   Adj. R2: 0.062633
+
+============================================================
+Municípios controles winsor 1% 
+============================================================
+
+OLS estimation, Dep. Var.: temporalidade_winsor_1
+Observations: 330,090
+Standard-errors: Heteroskedasticity-robust 
+                            Estimate Std. Error   t value   Pr(>|t|)    
+(Intercept)                33.797250   2.177532  15.52089  < 2.2e-16 ***
+ano_modelo2023             19.567625   2.218915   8.81855  < 2.2e-16 ***
+ano_modelo2024             15.026431   2.142943   7.01205 2.3529e-12 ***
+ano_modelo2025              9.159388   2.138877   4.28234 1.8499e-05 ***
+pregao_modelo             -10.951573   0.305939 -35.79655  < 2.2e-16 ***
+regiao_modeloCentro-Oeste   0.525036   0.439533   1.19453 2.3227e-01    
+regiao_modeloNordeste       3.246225   0.518999   6.25478 3.9856e-10 ***
+regiao_modeloNorte          4.281777   0.625110   6.84964 7.4165e-12 ***
+regiao_modeloSudeste        4.976364   0.276881  17.97290  < 2.2e-16 ***
+i_gem_inct_z               -2.452238   0.195796 -12.52447  < 2.2e-16 ***
+i_gm_cfa_z                 -1.528309   0.139036 -10.99217  < 2.2e-16 ***
+populacao_modelo2           4.975230   0.421150  11.81343  < 2.2e-16 ***
+populacao_modelo3           8.483575   0.414244  20.47965  < 2.2e-16 ***
+populacao_modelo4          14.499657   0.419190  34.58967  < 2.2e-16 ***
+populacao_modelo5          20.966694   0.521975  40.16798  < 2.2e-16 ***
+populacao_modelo6          28.788198   0.548953  52.44200  < 2.2e-16 ***
+populacao_modelo7          40.108922   0.786003  51.02896  < 2.2e-16 ***
+pib_per_capta_log_z        -2.137802   0.145341 -14.70885  < 2.2e-16 ***
+idh_z                      -1.496281   0.253033  -5.91338 3.3548e-09 ***
+... 1 variable was removed because of collinearity (populacao_modelo-)
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 59.9   Adj. R2: 0.031594
