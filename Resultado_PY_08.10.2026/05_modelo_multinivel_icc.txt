@@ -1,0 +1,72 @@
+MODELO MULTINÍVEL - TEMPORALIDADE
+
+MODELO NULO
+
+Modelo linear misto estimado por máxima verossimilhança
+Fórmula: temporalidade_modelo ~ 1 + (1 | codigo_municipio_modelo)
+AIC: 3652101.50   BIC: 3652133.62   logLik: -1826047.75   -2*logLik: 3652095.50   gl residual: 330087
+Resíduos padronizados (mín, 1Q, mediana, 3Q, máx): -8.0892  -0.3828  -0.1613  0.1414  18.9524
+Efeitos aleatórios:
+  codigo_municipio_modelo    (Intercepto)  variância    2236.2885   desvio-padrão 47.2894
+  Residual                                variância    3575.8123   desvio-padrão 59.7981
+Observações: 330090, grupos (codigo_municipio_modelo): 4885
+Efeitos fixos:
+               Estimativa  Erro-padrão   Estat. t
+(Intercept)       59.1978       0.7196     82.269
+ICC ajustado: 0.384764   ICC não ajustado: 0.384764   Ajuste singular: não
+
+
+MODELO COMPLETO COM CONTROLES MUNICIPAIS
+
+Modelo linear misto estimado por máxima verossimilhança
+Fórmula: temporalidade_modelo ~ ano_modelo + pregao_modelo + i_gem_inct_z + i_gm_cfa_z + populacao_modelo + pib_per_capta_log_z + idh_z + (1 | codigo_municipio_modelo)
+AIC: 3647447.64   BIC: 3647629.66   logLik: -1823706.82   -2*logLik: 3647413.64   gl residual: 330073
+Resíduos padronizados (mín, 1Q, mediana, 3Q, máx): -8.0195  -0.3954  -0.1512  0.1532  19.2023
+Efeitos aleatórios:
+  codigo_municipio_modelo    (Intercepto)  variância    2136.9731   desvio-padrão 46.2274
+  Residual                                variância    3526.9111   desvio-padrão 59.3878
+Observações: 330090, grupos (codigo_municipio_modelo): 4885
+Efeitos fixos:
+                       Estimativa  Erro-padrão   Estat. t
+(Intercept)               43.8384       2.6796     16.360
+ano_modelo2023            28.1151       1.8779     14.972
+ano_modelo2024            14.0117       1.8137      7.726
+ano_modelo2025             4.6000       1.8122      2.538
+pregao_modelo            -12.7097       0.3210    -39.598
+i_gem_inct_z              -2.2050       1.1276     -1.956
+i_gm_cfa_z                -0.6491       0.8765     -0.741
+populacao_modelo2          6.3522       2.2933      2.770
+populacao_modelo3          9.6917       2.2666      4.276
+populacao_modelo4         16.1337       2.4325      6.633
+populacao_modelo5         23.5177       3.3748      6.969
+populacao_modelo6         33.0886       3.6819      8.987
+populacao_modelo7         50.5429       7.3671      6.861
+pib_per_capta_log_z       -2.8692       0.9483     -3.026
+idh_z                     -3.2651       1.1850     -2.755
+ICC ajustado: 0.377298   ICC não ajustado: 0.366184   Ajuste singular: não
+
+
+COMPONENTES DE VARIÂNCIA - MODELO COMPLETO
+
+                    grp        var1 var2        vcov     sdcor
+codigo_municipio_modelo (Intercept)      2136.973138 46.227407
+               Residual                  3526.911079 59.387802
+
+
+DIAGNÓSTICO MULTINÍVEL
+
+                     indicador     resultado
+            Observações usadas  3.300900e+05
+             Municípios usados  4.885000e+03
+             ICC nulo ajustado  3.847642e-01
+         ICC nulo não ajustado  3.847642e-01
+         ICC completo ajustado  3.772982e-01
+     ICC completo não ajustado  3.661839e-01
+    Singular fit - modelo nulo  0.000000e+00
+Singular fit - modelo completo  0.000000e+00
+             AIC - modelo nulo  3.652102e+06
+             BIC - modelo nulo  3.652134e+06
+          LogLik - modelo nulo -1.826048e+06
+         AIC - modelo completo  3.647448e+06
+         BIC - modelo completo  3.647630e+06
+      LogLik - modelo completo -1.823707e+06

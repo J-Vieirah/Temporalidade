@@ -1,0 +1,246 @@
+EXTENSÕES - ROBUSTEZ ADICIONAL
+
+E1. LOG E WINSOR COM ERRO CLUSTERIZADO
+
+------------------------------------------------------------
+Geral em log, cluster
+------------------------------------------------------------
+Estimação por MQO. Variável dependente: temporalidade_log
+Observações: 386.535
+Erros-padrão: Clusterizado (cluster_geral). 5.544 clusters
+                    Estimativa  Erro-padrão    Estat. t      p-valor
+(Intercept)           3.394478     0.065303    51.98004    < 2.2e-16 ***
+ano_modelo2023        0.504547     0.061895     8.15166   4.3999e-16 ***
+ano_modelo2024        0.514637     0.058604     8.78155    < 2.2e-16 ***
+ano_modelo2025        0.513978     0.057848     8.88498    < 2.2e-16 ***
+municipio_dummy       0.027725     0.030153     0.91948     0.357883 
+pregao_modelo        -0.254332     0.011611   -21.90441    < 2.2e-16 ***
+---
+Significância: 0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.728823   R2: 0.014875   R2 ajustado: 0.014862
+
+------------------------------------------------------------
+Geral winsor 1%, cluster
+------------------------------------------------------------
+Estimação por MQO. Variável dependente: temporalidade_winsor_1
+Observações: 386.535
+Erros-padrão: Clusterizado (cluster_geral). 5.544 clusters
+                    Estimativa  Erro-padrão    Estat. t      p-valor
+(Intercept)          43.890459     5.903656     7.43445   1.2100e-13 ***
+ano_modelo2023       17.517951     5.772203     3.03488     0.002417 **
+ano_modelo2024       17.281319     5.550455     3.11350     0.001858 **
+ano_modelo2025       12.517093     5.483478     2.28269     0.022486 *
+municipio_dummy       7.308351     1.973057     3.70408     0.000214 ***
+pregao_modelo       -11.732687     0.965037   -12.15775    < 2.2e-16 ***
+---
+Significância: 0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 58.4846   R2: 0.008232   R2 ajustado: 0.008219
+
+------------------------------------------------------------
+Controles em log, cluster
+------------------------------------------------------------
+Estimação por MQO. Variável dependente: temporalidade_log
+Observações: 330.090
+Erros-padrão: Clusterizado (codigo_municipio_modelo). 4.885 clusters
+                              Estimativa  Erro-padrão    Estat. t      p-valor
+(Intercept)                     3.138250     0.063349    49.53874    < 2.2e-16 ***
+ano_modelo2023                  0.517205     0.067194     7.69719   1.6723e-14 ***
+ano_modelo2024                  0.467789     0.059398     7.87552   4.1508e-15 ***
+ano_modelo2025                  0.457278     0.058944     7.75783   1.0447e-14 ***
+pregao_modelo                  -0.258237     0.010893   -23.70702    < 2.2e-16 ***
+regiao_modeloCentro-Oeste       0.067178     0.034923     1.92361     0.054461 .
+regiao_modeloNordeste           0.074467     0.043685     1.70462     0.088329 .
+regiao_modeloNorte              0.108775     0.043267     2.51406     0.011967 *
+regiao_modeloSudeste            0.106579     0.030677     3.47425     0.000517 ***
+i_gem_inct_z                   -0.019189     0.015870    -1.20913     0.226672 
+i_gm_cfa_z                     -0.028144     0.011571    -2.43227     0.015040 *
+populacao_modelo2               0.080053     0.026847     2.98180     0.002880 **
+populacao_modelo3               0.146617     0.029194     5.02210   5.2929e-07 ***
+populacao_modelo4               0.248964     0.030786     8.08697   7.6497e-16 ***
+populacao_modelo5               0.335199     0.041021     8.17147   3.8456e-16 ***
+populacao_modelo6               0.477712     0.045418    10.51815    < 2.2e-16 ***
+populacao_modelo7               0.607033     0.102145     5.94288   2.9950e-09 ***
+pib_per_capta_log_z            -0.019123     0.011706    -1.63365     0.102396 
+idh_z                          -0.018847     0.019852    -0.94939     0.342471 
+---
+Significância: 0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.726559   R2: 0.062684   R2 ajustado: 0.062633
+
+------------------------------------------------------------
+Controles winsor 1%, cluster
+------------------------------------------------------------
+Estimação por MQO. Variável dependente: temporalidade_winsor_1
+Observações: 330.090
+Erros-padrão: Clusterizado (codigo_municipio_modelo). 4.885 clusters
+                              Estimativa  Erro-padrão    Estat. t      p-valor
+(Intercept)                    33.797250     5.782557     5.84469   5.4046e-09 ***
+ano_modelo2023                 19.567625     6.245266     3.13319     0.001739 **
+ano_modelo2024                 15.026431     5.547752     2.70856     0.006781 **
+ano_modelo2025                  9.159388     5.509896     1.66235     0.096506 .
+pregao_modelo                 -10.951573     0.814215   -13.45047    < 2.2e-16 ***
+regiao_modeloCentro-Oeste       0.525036     2.865340     0.18324     0.854620 
+regiao_modeloNordeste           3.246225     3.897020     0.83300     0.404884 
+regiao_modeloNorte              4.281777     3.607628     1.18687     0.235338 
+regiao_modeloSudeste            4.976364     2.759511     1.80335     0.071395 .
+i_gem_inct_z                   -2.452238     1.342858    -1.82613     0.067891 .
+i_gm_cfa_z                     -1.528309     0.925543    -1.65126     0.098750 .
+populacao_modelo2               4.975230     2.109756     2.35820     0.018403 *
+populacao_modelo3               8.483575     2.332522     3.63708     0.000279 ***
+populacao_modelo4              14.499657     2.504809     5.78873   7.5352e-09 ***
+populacao_modelo5              20.966694     3.346760     6.26477   4.0543e-10 ***
+populacao_modelo6              28.788198     3.754025     7.66862   2.0847e-14 ***
+populacao_modelo7              40.108922     9.013910     4.44967   8.7915e-06 ***
+pib_per_capta_log_z            -2.137802     0.899393    -2.37694     0.017495 *
+idh_z                          -1.496281     1.687127    -0.88688     0.375186 
+---
+Significância: 0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 59.9198   R2: 0.031647   R2 ajustado: 0.031594
+
+============================================================
+E2. PREGÃO x ENTE (cluster geral)
+
+Estimação por MQO. Variável dependente: temporalidade_modelo
+Observações: 386.535
+Erros-padrão: Clusterizado (cluster_geral). 5.544 clusters
+                                  Estimativa  Erro-padrão    Estat. t      p-valor
+(Intercept)                        84.017885    12.725523     6.60231   4.4253e-11 ***
+ano_modelo2023                      8.221003     9.405703     0.87404     0.382132 
+ano_modelo2024                      4.246577     9.140899     0.46457     0.642258 
+ano_modelo2025                     -2.667875     9.096784    -0.29328     0.769322 
+municipio_dummy                   -18.882844     8.985165    -2.10156     0.035637 *
+pregao_modelo                     -39.177389     8.672787    -4.51728   6.3940e-06 ***
+municipio_dummy:pregao_modelo      29.162469     8.737725     3.33754     0.000851 ***
+---
+Significância: 0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 68.0592   R2: 0.008980   R2 ajustado: 0.008965
+
+                         comparacao  estimativa  erro_padrao      p_valor
+                    Pregão na União  -39.177389     8.672787 6.393963e-06
+              Pregão nos Municípios  -10.014921     1.004356 3.184517e-23
+Município x União nas concorrências  -18.882844     8.985165 3.563704e-02
+      Município x União nos pregões   10.279625     2.043924 5.076239e-07
+
+============================================================
+E3. ASSOCIAÇÃO DO PREGÃO POR FAIXA POPULACIONAL (cluster municipal)
+
+faixa_populacional             descricao     n  pregao_dias  erro_padrao_cluster      p_valor
+                 1        até 5 mil hab. 31043    -4.262319             1.647539 9.707884e-03
+                 2       5 a 10 mil hab. 36070    -9.122410             1.819802 5.552270e-07
+                 3      10 a 20 mil hab. 51094    -7.347202             1.656480 9.390694e-06
+                 4      20 a 50 mil hab. 83472    -9.345511             1.640478 1.292137e-08
+                 5     50 a 100 mil hab. 42036    -9.752159             2.664851 2.553252e-04
+                 6    100 a 500 mil hab. 61982   -22.663725             2.797034 6.729814e-16
+                 7 acima de 500 mil hab. 24393   -11.881062             7.854380 1.304290e-01
+
+============================================================
+E4. TESTE DE MUNDLAK (cluster municipal)
+
+Estimação por MQO. Variável dependente: temporalidade_modelo
+Observações: 330.090
+Erros-padrão: Clusterizado (codigo_municipio_modelo). 4.885 clusters
+                   Estimativa  Erro-padrão    Estat. t      p-valor
+(Intercept)         73.850254    20.389499     3.62197     0.000295 ***
+ano_modelo2023      27.389356    10.234841     2.67609     0.007474 **
+ano_modelo2024      13.282220     9.371450     1.41731     0.156457 
+ano_modelo2025       3.868370     9.338532     0.41424     0.678718 
+pregao_modelo      -12.817936     0.651108   -19.68633    < 2.2e-16 ***
+media_pregao        28.792742     7.265947     3.96270   7.5165e-05 ***
+media_ano2023      -65.073104    18.984033    -3.42778     0.000614 ***
+media_ano2024      -47.550157    19.205056    -2.47592     0.013323 *
+media_ano2025      -30.886882    19.293838    -1.60087     0.109471 
+---
+Significância: 0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 70.8507   R2: 0.010563   R2 ajustado: 0.010539
+
+Wald conjunto das médias municipais: 58.919 (4 gl), p = 4.8927e-12
+
+============================================================
+E5. MULTINÍVEL COMPLETO COM REGIÃO
+
+Modelo linear misto estimado por máxima verossimilhança
+Fórmula: temporalidade_modelo ~ ano_modelo + pregao_modelo + regiao_modelo + i_gem_inct_z + i_gm_cfa_z + populacao_modelo + pib_per_capta_log_z + idh_z + (1 | codigo_municipio_modelo)
+AIC: 3647429.02   BIC: 3647653.87   logLik: -1823693.51   -2*logLik: 3647387.02   gl residual: 330069
+Resíduos padronizados (mín, 1Q, mediana, 3Q, máx): -8.0177  -0.3956  -0.1511  0.1532  19.1999
+Efeitos aleatórios:
+  codigo_municipio_modelo    (Intercepto)  variância    2120.6378   desvio-padrão 46.0504
+  Residual                                variância    3526.9806   desvio-padrão 59.3884
+Observações: 330090, grupos (codigo_municipio_modelo): 4885
+Efeitos fixos:
+                             Estimativa  Erro-padrão   Estat. t
+(Intercept)                     40.5394       2.7635     14.670
+ano_modelo2023                  28.0800       1.8777     14.954
+ano_modelo2024                  13.9609       1.8135      7.698
+ano_modelo2025                   4.5504       1.8121      2.511
+pregao_modelo                  -12.7242       0.3210    -39.641
+regiao_modeloCentro-Oeste        3.4421       3.1273      1.101
+regiao_modeloNordeste            3.7758       3.0835      1.225
+regiao_modeloNorte               3.5653       3.6719      0.971
+regiao_modeloSudeste            10.2731       2.1488      4.781
+i_gem_inct_z                    -0.8597       1.1887     -0.723
+i_gm_cfa_z                      -1.1178       0.9045     -1.236
+populacao_modelo2                5.7180       2.2992      2.487
+populacao_modelo3                8.8367       2.3159      3.816
+populacao_modelo4               14.2857       2.5836      5.529
+populacao_modelo5               21.2049       3.6219      5.855
+populacao_modelo6               29.8007       4.0193      7.414
+populacao_modelo7               46.5996       7.7161      6.039
+pib_per_capta_log_z             -2.4205       0.9879     -2.450
+idh_z                           -4.2033       1.3929     -3.018
+ICC ajustado: 0.375492   ICC não ajustado: 0.363028   Ajuste singular: não
+
+============================================================
+E5. ICC POR ESCALA E ESPECIFICAÇÃO
+
+                      modelo      icc  var_municipio  var_residual
+               Nulo, em dias 0.384764    2236.288508   3575.812346
+                Nulo, em log 0.348183       0.210207      0.393520
+      Nulo, winsorizado a 1% 0.359436    1474.965644   2628.585779
+Completo com região, em dias 0.375492    2120.637802   3526.980589
+
+============================================================
+E6. TEMPORALIDADE POR SEMESTRE DE DIVULGAÇÃO
+
+semestre      n      media  mediana   p90     p99  maximo  janela_minima_dias
+ 2022-S1    348 102.899425     25.5 310.5 1249.00  1491.0                1419
+ 2022-S2    954  37.712788     16.0  36.7  686.97  1277.0                1236
+ 2023-S1   4542  69.862395     30.0 128.9  889.00  1186.0                1054
+ 2023-S2  19489  58.124019     34.0 106.0  509.48  1043.0                 872
+ 2024-S1  71821  60.419265     35.0 117.0  506.00   855.0                 688
+ 2024-S2  92408  58.394977     35.0 114.0  427.00   677.0                 504
+ 2025-S1  89902  56.097072     36.0 115.0  329.00   485.0                 323
+ 2025-S2 107071  49.671564     36.0 101.0  208.00   317.0                 139
+
+============================================================
+E6. GERAL, JANELA DE 365 DIAS OU MAIS, CLUSTER
+
+Estimação por MQO. Variável dependente: temporalidade_modelo
+Observações: 255.301
+Erros-padrão: Clusterizado (cluster_geral). 5.246 clusters
+                    Estimativa  Erro-padrão    Estat. t      p-valor
+(Intercept)          54.450137     9.576268     5.68595   1.3712e-08 ***
+ano_modelo2023        8.839577     9.428892     0.93750     0.348545 
+ano_modelo2024        4.432356     9.144266     0.48471     0.627899 
+ano_modelo2025        2.220200     9.111977     0.24366     0.807506 
+municipio_dummy      11.595680     2.534621     4.57492   4.8739e-06 ***
+pregao_modelo       -10.868636     1.553343    -6.99693   2.9444e-12 ***
+---
+Significância: 0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 78.0491   R2: 0.005362   R2 ajustado: 0.005343
+
+============================================================
+E6. EFEITOS FIXOS, JANELA DE 365 DIAS OU MAIS
+
+Estimação por MQO. Variável dependente: temporalidade_modelo
+Observações: 214.807
+Efeitos fixos: codigo_municipio_modelo: 4.316
+Observações descartadas por serem únicas no grupo: 340
+Erros-padrão: Clusterizado (codigo_municipio_modelo). 4.316 clusters
+                   Estimativa  Erro-padrão    Estat. t      p-valor
+ano_modelo2023      31.369468    10.471726     2.99563     0.002754 **
+ano_modelo2024      16.289868     9.588329     1.69893     0.089405 .
+ano_modelo2025      10.836005     9.555890     1.13396     0.256874 
+pregao_modelo      -12.394360     0.857285   -14.45769    < 2.2e-16 ***
+---
+Significância: 0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 64.1874   R2: 0.388252   R2 ajustado: 0.375700
+R2 within: 0.008341   R2 within ajustado: 0.008322

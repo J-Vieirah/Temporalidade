@@ -1,0 +1,91 @@
+RELATÓRIO DE VALIDAÇÃO FINAL DOS MODELOS - PNCP - VERSÃO DEFESA (PYTHON)
+
+Arquivo analisado: Dados.contratacoes.Uniao.Munic_conc.pregao_2022.2025_08.10.2026_corrigida.xlsx
+Tamanho: 73.772.254 bytes
+Última modificação do arquivo: 08/10/2026 20:35
+SHA-256 do arquivo: 81f59a4fb4329a232ed3ea0b3a7c501b95a96be6c8eea935e40d3e4984d5de1b
+Execução: 08/10/2026 20:42
+Python 3.13.13, numpy 2.4.6, pandas 3.0.3, scipy 1.17.1, matplotlib 3.11.0
+Observações totais: 386535
+Variáveis totais: 63
+
+1. Estatística descritiva
+Foram geradas estatísticas descritivas completas, incluindo n, média, mediana, desvio padrão, mínimo, máximo, percentis, assimetria e curtose.
+
+2. Tabelas por grupos
+Foram geradas tabelas por União/Municípios, Região, Pregão/não Pregão e faixa populacional.
+
+3. Correlação
+Foi calculada matriz de correlação de Spearman como principal. A matriz de Pearson foi gerada como complemento.
+
+4. Testes de diferença
+Foram realizados testes Mann-Whitney para União versus Municípios e Pregão versus não Pregão.
+Foram realizados testes Kruskal-Wallis para Região, Ano e Faixa Populacional.
+
+5. Diagnósticos econométricos
+Foram realizados VIF, Breusch-Pagan, RESET e teste de Hausman diagnóstico para FE x RE.
+Como o RESET indicou possível inadequação da forma funcional das especificações lineares iniciais, foram estimadas análises de sensibilidade com termos quadráticos para as variáveis contínuas e interação entre Pregão e faixa populacional.
+Também foi estimado modelo não linear com erros clusterizados por município, e a estabilidade do coeficiente do Pregão foi comparada entre as especificações original e alternativa.
+
+6. Modelos comparativos
+Foram estimados modelos OLS robustos, modelos com cluster, efeitos fixos municipais, robustez com log e robustez com winsorização.
+
+7. Controles municipais
+O i_GeM.INCT substitui o antigo i_EGM. O i_GM.CFA foi preservado. Ambos foram padronizados por z-score na base municipal.
+A faixa populacional foi tratada como variável categórica. O PIB per capita foi convertido para log(1 + PIB per capita) e padronizado por z-score. O IDH foi padronizado por z-score.
+
+8. Multinível
+Foram estimados um modelo multinível nulo e um modelo completo com controles municipais, por máxima verossimilhança. O ICC mede a proporção da variância atribuível ao nível municipal.
+
+9. Economicidade
+A Economicidade foi tratada como análise complementar e recalculada a partir dos valores estimado e homologado. São válidos somente registros com valor estimado estritamente positivo, valor homologado não negativo e valor homologado não superior ao estimado.
+
+10. Observação metodológica
+As variáveis municipais agregadas são invariantes dentro do município e, por isso, não são estimadas no modelo de efeitos fixos. Elas são exploradas nos modelos com cluster e no multinível.
+
+11. Diferenças em relação ao script R
+O '-' das colunas municipais nas linhas da União é tratado como ausente. Por isso, códigos e clusters municipais distintos e faixas populacionais aparecem com uma unidade a menos do que no R.
+
+12. Checagens de integridade da base (arquivo 17)
+ATENÇÃO: o ano de referência (2022) tem só 0,34% das contratações; interprete as dummies de ano apenas como controle.
+
+13. Robustez adicional (arquivo 18)
+Em log e com cluster, a dummy de Município vale 0,0277 (EP 0,0302; p = 0,358).
+O Pregão se associa a -39,2 dias na União e a -10,0 dias nos Municípios.
+Por faixa populacional, o coeficiente do Pregão varia de -4,3 a -22,7 dias.
+Mundlak com cluster: Wald = 58,9 (4 gl), p = 4.8927e-12.
+Os controles e a região reduzem em 5,2% a variância entre municípios.
+ICC nulo entre 0,348 e 0,385, conforme a escala.
+34,0% das contratações foram divulgadas a menos de 365 dias da coleta (19/05/2026); processos longos dessas coortes ainda não aparecem.
+Nas coortes com janela completa, o ICC nulo é 0,463.
+
+Arquivos gerados:
+00_colunas_usadas_pelo_script.xlsx
+00_lista_variaveis_base.xlsx
+01_tabelas_validacao_modelo_DEFESA.xlsx
+02B_modelos_controles_municipais_temporalidade.html
+02C_sensibilidade_forma_funcional.html
+02_modelos_comparativos_temporalidade.html
+03_modelos_economicidade_complementar.html
+04B_sumarios_controles_municipais_temporalidade.txt
+04C_sumarios_sensibilidade_forma_funcional.txt
+04_sumarios_modelos_temporalidade.txt
+05_modelo_multinivel_icc.txt
+06_diagnosticos_vif_bp_reset_hausman.txt
+07_sumarios_economicidade.txt
+08_histograma_temporalidade.png
+09_histograma_temporalidade_log.png
+10_boxplot_temporalidade_pregao.png
+11_boxplot_temporalidade_ente.png
+12_boxplot_temporalidade_regiao.png
+13_boxplot_temporalidade_populacao.png
+14_histograma_economicidade_original.png
+15_histograma_economicidade_winsor.png
+17_checagens_integridade_base.xlsx
+18B_robustez_log_winsor_cluster.html
+18_extensoes_robustez.txt
+18_extensoes_robustez.xlsx
+19_coeficientes_todos_modelos.xlsx
+
+Resultados salvos em: C:\Users\jviei\downloads\Validacao.08.10.2026_Python\Resultados_PY_PNCP_DEFESA_INCT_IDH_PIB
+Tempo total: 96 segundos

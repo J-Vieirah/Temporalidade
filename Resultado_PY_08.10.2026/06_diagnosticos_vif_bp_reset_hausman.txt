@@ -1,0 +1,98 @@
+VIF - MODELO GERAL
+
+       variavel      GVIF  Df  GVIF^(1/(2*Df))
+     ano_modelo  1.030879   3        1.0050815
+municipio_dummy 1.0388532   1        1.0192415
+  pregao_modelo 1.0120102   1        1.0059872
+
+
+VIF - MODELO MUNICIPAL
+
+     variavel      GVIF  Df  GVIF^(1/(2*Df))
+   ano_modelo 1.0139953   3        1.0023191
+pregao_modelo 1.0120165   1        1.0059903
+regiao_modelo  1.022549   4        1.0027912
+
+
+VIF - MODELO MUNICIPAL COM CONTROLES
+
+           variavel      GVIF  Df  GVIF^(1/(2*Df))
+         ano_modelo 1.0239499   3        1.0039524
+      pregao_modelo 1.0157634   1        1.0078509
+      regiao_modelo 3.3593533   4        1.1635417
+       i_gem_inct_z 3.4249187   1        1.8506536
+         i_gm_cfa_z 1.7281543   1        1.3145928
+   populacao_modelo 3.6410025   6        1.1137005
+pib_per_capta_log_z  2.154907   1        1.4679601
+              idh_z 4.9644123   1        2.2280961
+
+
+BREUSCH-PAGAN
+
+                                         teste  estatistica  p_valor                         metodo erro
+                  Breusch-Pagan - Modelo Geral    4143.9502        0 studentized Breusch-Pagan test None
+              Breusch-Pagan - Modelo Municipal    4138.8668        0 studentized Breusch-Pagan test None
+Breusch-Pagan - Modelo Municipal com Controles    5192.7557        0 studentized Breusch-Pagan test None
+
+
+RESET - ESPECIFICAÇÕES ORIGINAIS
+
+                                 teste  estatistica       p_valor     metodo erro
+                  RESET - Modelo Geral    110.09524 1.5843708e-48 RESET test None
+              RESET - Modelo Municipal     49.24147 4.1484993e-22 RESET test None
+RESET - Modelo Municipal com Controles    14.209209 6.7496989e-07 RESET test None
+
+
+RESET - ANÁLISE DE SENSIBILIDADE FUNCIONAL
+
+                              teste  estatistica       p_valor     metodo erro
+      Modelo original com controles    14.209209 6.7496989e-07 RESET test None
+     Controles + termos quadráticos    9.2068693 0.00010037348 RESET test None
+     Controles + Pregão x População    16.140314 9.7879897e-08 RESET test None
+Controles + quadráticos + interação    12.498796  3.732909e-06 RESET test None
+
+
+COMPARAÇÃO DO COEFICIENTE DO PREGÃO - LM
+
+                                        modelo         termo  estimativa  erro_padrao  estatistica        p_valor
+                     LM original com controles pregao_modelo  -10.593049    0.3635779    -29.13557 2.1975224e-186
+                     LM com termos quadráticos pregao_modelo  -10.566177   0.36359889   -29.059983 1.9760908e-185
+ LM com Pregão x População (efeito na faixa 1) pregao_modelo  -4.2623192     1.112982    -3.829639  0.00012835508
+LM quadráticos + interação (efeito na faixa 1) pregao_modelo  -4.3079359    1.1129772   -3.8706417  0.00010857011
+
+
+COMPARAÇÃO DO COEFICIENTE DO PREGÃO - CLUSTER MUNICIPAL
+
+                 modelo         termo  estimativa  erro_padrao  estatistica       p_valor
+  Original clusterizado pregao_modelo  -10.593049   0.95803673   -11.057039 4.3550543e-28
+Não linear clusterizado pregao_modelo  -10.566177   0.96663198   -10.930921 1.7037242e-27
+
+
+VALIDAÇÃO DA ECONOMICIDADE
+
+                             indicador  resultado
+                    Observações totais     386535
+                Valor estimado ausente          0
+              Valor homologado ausente          0
+           Valor estimado igual a zero       3572
+               Valor estimado negativo          3
+             Valor homologado negativo          0
+ Valor homologado maior que o estimado       5356
+Registros inválidos para economicidade       8931
+   Economicidade válida após validação     377604
+          Percentual válido da amostra  97.689472
+
+
+HAUSMAN
+
+                      teste  estatistica       p_valor       metodo                                                                                                                         observacao
+Hausman - FE x RE municipal    256.58535 2.4818317e-54 Hausman Test Comparação diagnóstica entre FE e RE para os coeficientes comuns: ano e pregão. Variáveis municipais invariantes não entram no FE.
+
+
+COEFICIENTES COMPARADOS NO HAUSMAN
+
+                       FE         RE
+ano_modelo2023  27.389356  28.420338
+ano_modelo2024   13.28222  14.349066
+ano_modelo2025    3.86837  4.9786378
+pregao_modelo  -12.817936 -12.705852

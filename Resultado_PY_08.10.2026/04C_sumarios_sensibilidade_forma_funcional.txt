@@ -1,0 +1,69 @@
+ANÁLISE DE SENSIBILIDADE DA FORMA FUNCIONAL
+
+Quantidade de modelos estimados: 2
+
+============================================================
+Modelo original clusterizado
+============================================================
+
+Estimação por MQO. Variável dependente: temporalidade_modelo
+Observações: 330.090
+Erros-padrão: Clusterizado (codigo_municipio_modelo). 4.885 clusters
+                              Estimativa  Erro-padrão    Estat. t      p-valor
+(Intercept)                    48.165361     9.542944     5.04722   4.6456e-07 ***
+ano_modelo2023                 11.514320    10.159893     1.13331     0.257139 
+ano_modelo2024                  1.468680     9.218535     0.15932     0.873425 
+ano_modelo2025                 -6.781649     9.213501    -0.73606     0.461732 
+pregao_modelo                 -10.593049     0.958037   -11.05704    < 2.2e-16 ***
+regiao_modeloCentro-Oeste      -1.005721     3.394781    -0.29625     0.767048 
+regiao_modeloNordeste           1.870922     4.776497     0.39169     0.695302 
+regiao_modeloNorte              3.001757     4.370710     0.68679     0.492248 
+regiao_modeloSudeste            4.484679     3.587854     1.24996     0.211374 
+i_gem_inct_z                   -3.444913     1.661449    -2.07344     0.038184 *
+i_gm_cfa_z                     -1.459701     1.089818    -1.33940     0.180503 
+populacao_modelo2               5.400033     2.368069     2.28035     0.022630 *
+populacao_modelo3               9.327778     2.624640     3.55393     0.000383 ***
+populacao_modelo4              16.235849     3.040394     5.34005   9.7134e-08 ***
+populacao_modelo5              23.914722     4.281809     5.58519   2.4609e-08 ***
+populacao_modelo6              31.634074     4.537365     6.97190   3.5433e-12 ***
+populacao_modelo7              45.251934    11.673488     3.87647     0.000107 ***
+pib_per_capta_log_z            -2.423223     1.067590    -2.26981     0.023263 *
+idh_z                          -1.886372     2.168731    -0.86980     0.384450 
+---
+Significância: 0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 70.2297   R2: 0.027832   R2 ajustado: 0.027779
+
+============================================================
+Modelo não linear clusterizado
+============================================================
+
+Estimação por MQO. Variável dependente: temporalidade_modelo
+Observações: 330.090
+Erros-padrão: Clusterizado (codigo_municipio_modelo). 4.885 clusters
+                              Estimativa  Erro-padrão    Estat. t      p-valor
+(Intercept)                    48.794588     9.543865     5.11267   3.2978e-07 ***
+ano_modelo2023                 11.645996    10.145411     1.14791     0.251063 
+ano_modelo2024                  1.407907     9.214021     0.15280     0.878562 
+ano_modelo2025                 -6.872024     9.208824    -0.74624     0.455556 
+pregao_modelo                 -10.566177     0.966632   -10.93092    < 2.2e-16 ***
+regiao_modeloCentro-Oeste      -1.541615     3.222762    -0.47835     0.632421 
+regiao_modeloNordeste           1.006795     5.077004     0.19831     0.842815 
+regiao_modeloNorte              3.500079     4.566814     0.76642     0.443466 
+regiao_modeloSudeste            4.065655     3.598934     1.12968     0.258665 
+i_gem_inct_z                   -3.625469     1.954465    -1.85497     0.063661 .
+I(i_gem_inct_z^2)              -0.403532     0.858136    -0.47024     0.638203 
+i_gm_cfa_z                     -1.814801     1.241881    -1.46133     0.143988 
+I(i_gm_cfa_z^2)                -0.512102     0.513900    -0.99650     0.319056 
+populacao_modelo2               5.224198     2.356433     2.21699     0.026669 *
+populacao_modelo3               9.103544     2.591728     3.51254     0.000448 ***
+populacao_modelo4              16.088975     2.865249     5.61521   2.0718e-08 ***
+populacao_modelo5              23.794453     4.192296     5.67576   1.4605e-08 ***
+populacao_modelo6              31.912387     4.487554     7.11131   1.3158e-12 ***
+populacao_modelo7              46.600374    11.175206     4.16998   3.0991e-05 ***
+pib_per_capta_log_z            -3.137099     1.228305    -2.55401     0.010679 *
+I(pib_per_capta_log_z^2)        0.816717     0.461283     1.77053     0.076701 .
+idh_z                          -1.288795     2.737269    -0.47083     0.637782 
+I(idh_z^2)                     -0.203168     1.150546    -0.17658     0.859842 
+---
+Significância: 0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 70.2169   R2: 0.028186   R2 ajustado: 0.028121

@@ -1,0 +1,136 @@
+MODELOS COMPARATIVOS - TEMPORALIDADE
+
+Quantidade de modelos estimados: 7
+
+============================================================
+OLS robusto geral
+============================================================
+
+Estimação por MQO. Variável dependente: temporalidade_modelo
+Observações: 386.535
+Erros-padrão: Robusto à heterocedasticidade (HC1)
+                    Estimativa  Erro-padrão    Estat. t      p-valor
+(Intercept)          57.685915     4.611425    12.50935    < 2.2e-16 ***
+ano_modelo2023        7.899927     4.635133     1.70436     0.088315 .
+ano_modelo2024        4.037540     4.590229     0.87959     0.379080 
+ano_modelo2025       -2.830900     4.587184    -0.61713     0.537148 
+municipio_dummy       8.977298     0.258542    34.72282    < 2.2e-16 ***
+pregao_modelo       -11.558121     0.343608   -33.63755    < 2.2e-16 ***
+---
+Significância: 0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 68.0916   R2: 0.008035   R2 ajustado: 0.008022
+
+============================================================
+Cluster geral Município/CNPJ
+============================================================
+
+Estimação por MQO. Variável dependente: temporalidade_modelo
+Observações: 386.535
+Erros-padrão: Clusterizado (cluster_geral). 5.544 clusters
+                    Estimativa  Erro-padrão    Estat. t      p-valor
+(Intercept)          57.685915     9.380027     6.14987   8.2970e-10 ***
+ano_modelo2023        7.899927     9.409047     0.83961     0.401163 
+ano_modelo2024        4.037540     9.140315     0.44173     0.658703 
+ano_modelo2025       -2.830900     9.096298    -0.31121     0.755649 
+municipio_dummy       8.977298     2.149203     4.17704   2.9987e-05 ***
+pregao_modelo       -11.558121     1.108821   -10.42379    < 2.2e-16 ***
+---
+Significância: 0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 68.0916   R2: 0.008035   R2 ajustado: 0.008022
+
+============================================================
+Municípios OLS robusto
+============================================================
+
+Estimação por MQO. Variável dependente: temporalidade_modelo
+Observações: 330.090
+Erros-padrão: Robusto à heterocedasticidade (HC1)
+                              Estimativa  Erro-padrão    Estat. t      p-valor
+(Intercept)                    57.447449     4.690074    12.24873    < 2.2e-16 ***
+ano_modelo2023                 15.521401     4.774930     3.25060     0.001152 **
+ano_modelo2024                  4.288380     4.683148     0.91570     0.359822 
+ano_modelo2025                 -3.981908     4.678401    -0.85113     0.394700 
+pregao_modelo                 -10.036028     0.349589   -28.70808    < 2.2e-16 ***
+regiao_modeloCentro-Oeste       3.216253     0.436726     7.36446   1.7827e-13 ***
+regiao_modeloNordeste          14.718355     0.385659    38.16413    < 2.2e-16 ***
+regiao_modeloNorte             14.065112     0.607614    23.14811    < 2.2e-16 ***
+regiao_modeloSudeste           11.438797     0.292037    39.16901    < 2.2e-16 ***
+---
+Significância: 0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 70.7387   R2: 0.013689   R2 ajustado: 0.013665
+
+============================================================
+Municípios cluster municipal
+============================================================
+
+Estimação por MQO. Variável dependente: temporalidade_modelo
+Observações: 330.090
+Erros-padrão: Clusterizado (codigo_municipio_modelo). 4.885 clusters
+                              Estimativa  Erro-padrão    Estat. t      p-valor
+(Intercept)                    57.447449     9.351850     6.14290   8.7456e-10 ***
+ano_modelo2023                 15.521401     9.989660     1.55375     0.120310 
+ano_modelo2024                  4.288380     9.282174     0.46200     0.644101 
+ano_modelo2025                 -3.981908     9.230530    -0.43138     0.666208 
+pregao_modelo                 -10.036028     1.058455    -9.48177    < 2.2e-16 ***
+regiao_modeloCentro-Oeste       3.216253     2.963340     1.08535     0.277821 
+regiao_modeloNordeste          14.718355     2.946492     4.99521   6.0820e-07 ***
+regiao_modeloNorte             14.065112     3.239197     4.34216   1.4394e-05 ***
+regiao_modeloSudeste           11.438797     2.698430     4.23906   2.2860e-05 ***
+---
+Significância: 0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 70.7387   R2: 0.013689   R2 ajustado: 0.013665
+
+============================================================
+Municípios efeitos fixos
+============================================================
+
+Estimação por MQO. Variável dependente: temporalidade_modelo
+Observações: 329.824
+Efeitos fixos: codigo_municipio_modelo: 4.619
+Observações descartadas por serem únicas no grupo: 266
+Erros-padrão: Clusterizado (codigo_municipio_modelo). 4.619 clusters
+                   Estimativa  Erro-padrão    Estat. t      p-valor
+ano_modelo2023      27.389356    10.234839     2.67609     0.007475 **
+ano_modelo2024      13.282220     9.371448     1.41731     0.156461 
+ano_modelo2025       3.868370     9.338530     0.41424     0.678719 
+pregao_modelo      -12.817936     0.651108   -19.68634    < 2.2e-16 ***
+---
+Significância: 0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 58.9358   R2: 0.315146   R2 ajustado: 0.305413
+R2 within: 0.013721   R2 within ajustado: 0.013709
+
+============================================================
+Robustez log
+============================================================
+
+Estimação por MQO. Variável dependente: temporalidade_log
+Observações: 386.535
+Erros-padrão: Robusto à heterocedasticidade (HC1)
+                    Estimativa  Erro-padrão    Estat. t      p-valor
+(Intercept)           3.394478     0.024836   136.67774    < 2.2e-16 ***
+ano_modelo2023        0.504547     0.024910    20.25494    < 2.2e-16 ***
+ano_modelo2024        0.514637     0.024431    21.06466    < 2.2e-16 ***
+ano_modelo2025        0.513978     0.024402    21.06266    < 2.2e-16 ***
+municipio_dummy       0.027725     0.003039     9.12304    < 2.2e-16 ***
+pregao_modelo        -0.254332     0.003530   -72.05462    < 2.2e-16 ***
+---
+Significância: 0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.728823   R2: 0.014875   R2 ajustado: 0.014862
+
+============================================================
+Robustez winsor 1%
+============================================================
+
+Estimação por MQO. Variável dependente: temporalidade_winsor_1
+Observações: 386.535
+Erros-padrão: Robusto à heterocedasticidade (HC1)
+                    Estimativa  Erro-padrão    Estat. t      p-valor
+(Intercept)          43.890459     2.132245    20.58416    < 2.2e-16 ***
+ano_modelo2023       17.517951     2.140356     8.18460   2.7404e-16 ***
+ano_modelo2024       17.281319     2.101963     8.22151    < 2.2e-16 ***
+ano_modelo2025       12.517093     2.098060     5.96603   2.4330e-09 ***
+municipio_dummy       7.308351     0.222175    32.89460    < 2.2e-16 ***
+pregao_modelo       -11.732687     0.303513   -38.65624    < 2.2e-16 ***
+---
+Significância: 0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 58.4846   R2: 0.008232   R2 ajustado: 0.008219

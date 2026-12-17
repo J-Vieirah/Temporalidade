@@ -1,0 +1,266 @@
+<!DOCTYPE html><html lang='pt-BR'><head><meta charset='utf-8'>
+<title>Modelos comparativos de temporalidade</title><style>
+body{font-family:Arial,Helvetica,sans-serif;font-size:10pt;color:#111;margin:24px}
+table{border-collapse:collapse;border-top:1.5px solid #111;border-bottom:1.5px solid #111}
+caption{caption-side:top;text-align:left;font-weight:bold;padding-bottom:6px}
+th{border-bottom:1px solid #111;padding:4px 10px;text-align:center;font-weight:bold;vertical-align:bottom}
+td{padding:1px 10px;text-align:center;white-space:nowrap}
+td.rot,th.rot{text-align:left}
+tr.ep td{color:#333;padding-bottom:4px}
+tr.sep td{border-top:1px solid #111}
+p.nota{font-size:9pt;max-width:1100px}
+</style></head><body>
+<table><caption>Modelos comparativos de temporalidade</caption><tr><th class='rot'></th>
+<th>OLS robusto geral</th>
+<th>Cluster geral Município/CNPJ</th>
+<th>Municípios OLS robusto</th>
+<th>Municípios cluster municipal</th>
+<th>Municípios efeitos fixos</th>
+<th>Robustez log</th>
+<th>Robustez winsor 1%</th>
+</tr>
+<tr><td class='rot'>Intercepto</td>
+<td>57,686***</td>
+<td>57,686***</td>
+<td>57,447***</td>
+<td>57,447***</td>
+<td></td>
+<td>3,394***</td>
+<td>43,890***</td>
+</tr>
+<tr class='ep'><td></td>
+<td>(4,611)</td>
+<td>(9,380)</td>
+<td>(4,690)</td>
+<td>(9,352)</td>
+<td></td>
+<td>(0,025)</td>
+<td>(2,132)</td>
+</tr>
+<tr><td class='rot'>Ano 2023</td>
+<td>7,900+</td>
+<td>7,900</td>
+<td>15,521**</td>
+<td>15,521</td>
+<td>27,389**</td>
+<td>0,505***</td>
+<td>17,518***</td>
+</tr>
+<tr class='ep'><td></td>
+<td>(4,635)</td>
+<td>(9,409)</td>
+<td>(4,775)</td>
+<td>(9,990)</td>
+<td>(10,235)</td>
+<td>(0,025)</td>
+<td>(2,140)</td>
+</tr>
+<tr><td class='rot'>Ano 2024</td>
+<td>4,038</td>
+<td>4,038</td>
+<td>4,288</td>
+<td>4,288</td>
+<td>13,282</td>
+<td>0,515***</td>
+<td>17,281***</td>
+</tr>
+<tr class='ep'><td></td>
+<td>(4,590)</td>
+<td>(9,140)</td>
+<td>(4,683)</td>
+<td>(9,282)</td>
+<td>(9,371)</td>
+<td>(0,024)</td>
+<td>(2,102)</td>
+</tr>
+<tr><td class='rot'>Ano 2025</td>
+<td>-2,831</td>
+<td>-2,831</td>
+<td>-3,982</td>
+<td>-3,982</td>
+<td>3,868</td>
+<td>0,514***</td>
+<td>12,517***</td>
+</tr>
+<tr class='ep'><td></td>
+<td>(4,587)</td>
+<td>(9,096)</td>
+<td>(4,678)</td>
+<td>(9,231)</td>
+<td>(9,339)</td>
+<td>(0,024)</td>
+<td>(2,098)</td>
+</tr>
+<tr><td class='rot'>Município (ref.: União)</td>
+<td>8,977***</td>
+<td>8,977***</td>
+<td></td>
+<td></td>
+<td></td>
+<td>0,028***</td>
+<td>7,308***</td>
+</tr>
+<tr class='ep'><td></td>
+<td>(0,259)</td>
+<td>(2,149)</td>
+<td></td>
+<td></td>
+<td></td>
+<td>(0,003)</td>
+<td>(0,222)</td>
+</tr>
+<tr><td class='rot'>Pregão (ref.: concorrência)</td>
+<td>-11,558***</td>
+<td>-11,558***</td>
+<td>-10,036***</td>
+<td>-10,036***</td>
+<td>-12,818***</td>
+<td>-0,254***</td>
+<td>-11,733***</td>
+</tr>
+<tr class='ep'><td></td>
+<td>(0,344)</td>
+<td>(1,109)</td>
+<td>(0,350)</td>
+<td>(1,058)</td>
+<td>(0,651)</td>
+<td>(0,004)</td>
+<td>(0,304)</td>
+</tr>
+<tr><td class='rot'>Região Centro-Oeste</td>
+<td></td>
+<td></td>
+<td>3,216***</td>
+<td>3,216</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class='ep'><td></td>
+<td></td>
+<td></td>
+<td>(0,437)</td>
+<td>(2,963)</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr><td class='rot'>Região Nordeste</td>
+<td></td>
+<td></td>
+<td>14,718***</td>
+<td>14,718***</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class='ep'><td></td>
+<td></td>
+<td></td>
+<td>(0,386)</td>
+<td>(2,946)</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr><td class='rot'>Região Norte</td>
+<td></td>
+<td></td>
+<td>14,065***</td>
+<td>14,065***</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class='ep'><td></td>
+<td></td>
+<td></td>
+<td>(0,608)</td>
+<td>(3,239)</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr><td class='rot'>Região Sudeste</td>
+<td></td>
+<td></td>
+<td>11,439***</td>
+<td>11,439***</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class='ep'><td></td>
+<td></td>
+<td></td>
+<td>(0,292)</td>
+<td>(2,698)</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class='sep'><td class='rot'>Observações</td>
+<td>386.535</td>
+<td>386.535</td>
+<td>330.090</td>
+<td>330.090</td>
+<td>329.824</td>
+<td>386.535</td>
+<td>386.535</td>
+</tr>
+<tr><td class='rot'>R²</td>
+<td>0,008</td>
+<td>0,008</td>
+<td>0,014</td>
+<td>0,014</td>
+<td>0,315</td>
+<td>0,015</td>
+<td>0,008</td>
+</tr>
+<tr><td class='rot'>R² ajustado</td>
+<td>0,008</td>
+<td>0,008</td>
+<td>0,014</td>
+<td>0,014</td>
+<td>0,305</td>
+<td>0,015</td>
+<td>0,008</td>
+</tr>
+<tr><td class='rot'>R² within</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>0,014</td>
+<td></td>
+<td></td>
+</tr>
+<tr><td class='rot'>Efeitos fixos municipais</td>
+<td>Não</td>
+<td>Não</td>
+<td>Não</td>
+<td>Não</td>
+<td>Sim</td>
+<td>Não</td>
+<td>Não</td>
+</tr>
+<tr><td class='rot'>Erro-padrão</td>
+<td>robusto (HC1)</td>
+<td>cluster</td>
+<td>robusto (HC1)</td>
+<td>cluster</td>
+<td>cluster</td>
+<td>robusto (HC1)</td>
+<td>robusto (HC1)</td>
+</tr>
+<tr><td class='rot'>Nº de clusters</td>
+<td></td>
+<td>5.544</td>
+<td></td>
+<td>4.885</td>
+<td>4.619</td>
+<td></td>
+<td></td>
+</tr>
+</table>
+<p class='nota'>Nota: erros-padrão entre parênteses. + p &lt; 0,1; * p &lt; 0,05; ** p &lt; 0,01; *** p &lt; 0,001. O tipo de erro-padrão de cada coluna está indicado na própria tabela. Categorias de referência: ano de 2022, região Sul, faixa populacional 1 e concorrência.</p></body></html>

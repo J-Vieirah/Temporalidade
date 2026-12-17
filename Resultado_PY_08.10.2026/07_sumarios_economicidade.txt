@@ -1,0 +1,74 @@
+MODELOS COMPLEMENTARES DE ECONOMICIDADE
+
+Quantidade de modelos estimados: 3
+
+============================================================
+Economicidade cluster municipal
+============================================================
+
+Estimação por MQO. Variável dependente: economicidade_winsor_1
+Observações: 321.380
+Erros-padrão: Clusterizado (codigo_municipio_modelo). 4.859 clusters
+                              Estimativa  Erro-padrão    Estat. t      p-valor
+(Intercept)                    13.005957     0.758972    17.13628    < 2.2e-16 ***
+ano_modelo2023                  2.531916     0.846165     2.99223     0.002783 **
+ano_modelo2024                  1.813233     0.743895     2.43748     0.014826 *
+ano_modelo2025                  1.986385     0.741200     2.67996     0.007388 **
+pregao_modelo                  14.242168     0.179314    79.42585    < 2.2e-16 ***
+regiao_modeloCentro-Oeste       2.895853     0.374961     7.72308   1.3699e-14 ***
+regiao_modeloNordeste          -0.087582     0.324008    -0.27031     0.786935 
+regiao_modeloNorte              0.184768     0.582912     0.31697     0.751276 
+regiao_modeloSudeste            3.880020     0.272229    14.25276    < 2.2e-16 ***
+---
+Significância: 0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 22.2701   R2: 0.054718   R2 ajustado: 0.054694
+
+============================================================
+Economicidade efeitos fixos
+============================================================
+
+Estimação por MQO. Variável dependente: economicidade_winsor_1
+Observações: 321.116
+Efeitos fixos: codigo_municipio_modelo: 4.595
+Observações descartadas por serem únicas no grupo: 264
+Erros-padrão: Clusterizado (codigo_municipio_modelo). 4.595 clusters
+                   Estimativa  Erro-padrão    Estat. t      p-valor
+ano_modelo2023       0.974369     0.908245     1.07280     0.283415 
+ano_modelo2024       0.524391     0.865903     0.60560     0.544810 
+ano_modelo2025       0.727975     0.862922     0.84362     0.398928 
+pregao_modelo       13.821227     0.179179    77.13638    < 2.2e-16 ***
+---
+Significância: 0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 21.6341   R2: 0.107919   R2 ajustado: 0.094959
+R2 within: 0.040692   R2 within ajustado: 0.040680
+
+============================================================
+Economicidade controles cluster municipal
+============================================================
+
+Estimação por MQO. Variável dependente: economicidade_winsor_1
+Observações: 321.380
+Erros-padrão: Clusterizado (codigo_municipio_modelo). 4.859 clusters
+                              Estimativa  Erro-padrão    Estat. t      p-valor
+(Intercept)                    12.192861     0.810677    15.04035    < 2.2e-16 ***
+ano_modelo2023                  1.854628     0.848132     2.18672     0.028810 *
+ano_modelo2024                  1.304913     0.752351     1.73445     0.082902 .
+ano_modelo2025                  1.532307     0.750476     2.04178     0.041227 *
+pregao_modelo                  14.067119     0.181146    77.65643    < 2.2e-16 ***
+regiao_modeloCentro-Oeste       3.123796     0.403470     7.74232   1.1798e-14 ***
+regiao_modeloNordeste           1.745498     0.505805     3.45093     0.000563 ***
+regiao_modeloNorte              1.565542     0.630819     2.48176     0.013107 *
+regiao_modeloSudeste            3.672624     0.290580    12.63894    < 2.2e-16 ***
+i_gem_inct_z                    0.077388     0.196059     0.39472     0.693070 
+i_gm_cfa_z                     -0.122218     0.133582    -0.91493     0.360273 
+populacao_modelo2               0.874850     0.364393     2.40084     0.016395 *
+populacao_modelo3               1.310113     0.359862     3.64060     0.000275 ***
+populacao_modelo4               0.988078     0.395326     2.49940     0.012473 *
+populacao_modelo5               0.996839     0.528014     1.88790     0.059098 .
+populacao_modelo6               2.012438     0.562208     3.57953     0.000348 ***
+populacao_modelo7               0.876352     0.962535     0.91046     0.362624 
+pib_per_capta_log_z             0.093531     0.144869     0.64562     0.518555 
+idh_z                           1.068804     0.219359     4.87239   1.1376e-06 ***
+---
+Significância: 0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 22.2422   R2: 0.057090   R2 ajustado: 0.057037
