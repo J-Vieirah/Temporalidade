@@ -1,0 +1,58 @@
+{
+  "teste_conjunto_interacoes": {
+    "n": 330090,
+    "municipios": 4885,
+    "termos": [
+      "pregao_modelo:populacao_modelo2",
+      "pregao_modelo:populacao_modelo3",
+      "pregao_modelo:populacao_modelo4",
+      "pregao_modelo:populacao_modelo5",
+      "pregao_modelo:populacao_modelo6",
+      "pregao_modelo:populacao_modelo7"
+    ],
+    "wald_chi2": 33.22304526563193,
+    "gl": 6,
+    "p_chi2": 9.498808853858801e-06,
+    "F_aproximado": 5.537174210938655,
+    "p_F_aproximado": 9.924718943112554e-06,
+    "gl_denominador": 4884
+  },
+  "sensibilidade_economicidade": {
+    "principal_original_winsor": {
+      "n": 321380,
+      "clusters": 4859,
+      "coef_pregao": 14.067119447844755,
+      "ep_cluster": 0.18114557686540192,
+      "p_valor": 0.0
+    },
+    "alternativa_com_negativos": {
+      "n": 326541,
+      "clusters": 4866,
+      "coef_pregao": 25879036.921693712,
+      "ep_cluster": 23030461.104174044,
+      "p_valor": 0.2612011451356519
+    },
+    "alternativa_sem_zeros": {
+      "n": 326268,
+      "clusters": 4865,
+      "coef_pregao": 25889054.70528041,
+      "ep_cluster": 23040191.443618592,
+      "p_valor": 0.2612180285038672
+    },
+    "alternativa_winsor_global": {
+      "n": 326541,
+      "clusters": 4866,
+      "coef_pregao": 13.754775121664778,
+      "ep_cluster": 0.1825045199793579,
+      "p_valor": 0.0
+    },
+    "quantidades_monetarias_gerais": {
+      "validas_permitindo_negativos": 382960,
+      "homologacao_zero_valida": 350,
+      "homologado_acima_estimado": 5356,
+      "economicidade_original_valida": 377604
+    }
+  },
+  "limitacao_filtro_10_dias": "Não pode ser testado com a base final que já excluiu observações inferiores a dez dias. Necessária base pré-filtro.",
+  "aviso": "Resultados observacionais; testes não demonstram relações causais."
+}

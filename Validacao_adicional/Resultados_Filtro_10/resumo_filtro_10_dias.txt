@@ -1,0 +1,20 @@
+SENSIBILIDADE AO FILTRO DE DEZ DIAS — resultados associativos
+Base pré-filtro: Dados.contratacoes.Uniao.Munic_conc.pregao_2022.2025_05.10.2026.xlsx
+Linhas com temporalidade de 0 a 9: 29906
+Linhas com temporalidade >= 10: 386956
+
+sem_filtro_geral
+  municipio_dummy: beta=4.809890; EP cluster=2.110988; p=0.0227332
+  pregao_modelo: beta=-11.521045; EP cluster=1.069181; p=8.08486e-27
+sem_filtro_municipal_basico
+  pregao_modelo: beta=-10.105944; EP cluster=1.022660; p=8.14421e-23
+sem_filtro_municipal_ampliado
+  pregao_modelo: beta=-10.658768; EP cluster=0.924417; p=2.2887e-30
+com_filtro_10_geral
+  municipio_dummy: beta=8.957266; EP cluster=2.148692; p=3.10999e-05
+  pregao_modelo: beta=-11.517183; EP cluster=1.107847; p=4.38899e-25
+com_filtro_10_municipal_basico
+  pregao_modelo: beta=-10.007811; EP cluster=1.057050; p=4.33436e-21
+com_filtro_10_municipal_ampliado
+  pregao_modelo: beta=-10.593049; EP cluster=0.958037; p=4.35505e-28
+ATENÇÃO: não interprete diferenças entre amostras como efeitos causais do filtro.

@@ -1,0 +1,14 @@
+TESTES COMPLEMENTARES PARA DEFESA — PNCP
+Amostra municipal: 330,090; municípios: 4,885
+Wald interações Pregão × Porte: chi2(6)=33.22305; p=9.49881e-06
+F aproximado: 5.53717; p=9.92472e-06
+
+ECONOMICIDADE — coeficiente Pregão (pontos percentuais):
+principal_original_winsor: n=321380, b=14.06712, EP=0.18115, p=0
+alternativa_com_negativos: n=326541, b=25879036.92169, EP=23030461.10417, p=0.261201
+alternativa_sem_zeros: n=326268, b=25889054.70528, EP=23040191.44362, p=0.261218
+alternativa_winsor_global: n=326541, b=13.75478, EP=0.18250, p=0
+
+ATENÇÃO: diferentes definições da variável dependente alteram a população e os limites de winsorização.
+Não interpretar diferenças entre modelos como efeito causal.
+Filtro <10 dias: necessária a base anterior ao filtro para análise honesta.
