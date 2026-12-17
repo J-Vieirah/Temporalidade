@@ -1,0 +1,56 @@
+{
+  "arquivo": "C:\\Users\\jviei\\Downloads\\Verificacao.hipoteses_10.10.2026\\Dados.contratacoes.Uniao.Munic_conc.pregao_2022.2025_08.10.2026_corrigida.xlsx",
+  "executado_em": "2026-10-10T10:06:31",
+  "amostra": {
+    "observacoes": 330090,
+    "municipios": 4885
+  },
+  "H3": {
+    "n": 330090,
+    "clusters": 4885,
+    "restricoes": 4,
+    "estatistica_wald_chi2": 4.225935268086213,
+    "p_chi2_assintotico": 0.3762915114128191,
+    "estatistica_F_wald": 1.0564838170215531,
+    "gl_numerador": 4,
+    "gl_denominador_aproximado": 4884,
+    "p_F_aproximado": 0.3764144416769209,
+    "hipotese_nula": "Coeficientes das quatro dummies regionais conjuntamente iguais a zero",
+    "matriz_covar": "Cluster por código municipal, idêntico ao modelo municipal ampliado do script original"
+  },
+  "H5": {
+    "n": 330090,
+    "municipios": 4885,
+    "estimacao": "ML por máxima verossimilhança, intercepto aleatório municipal",
+    "controles_iguais": "Ano, Pregão, Região (Sul ref.), faixas populacionais (1 ref.), PIBpc log(z), IDH(z)",
+    "indicadores_adicionados": [
+      "i_gem_inct_z",
+      "i_gm_cfa_z"
+    ],
+    "LR_chi2": 2.1954861041158438,
+    "LR_gl": 2,
+    "LR_p": 0.33362320483527197,
+    "reduzido": {
+      "logLik": -1823694.608336772,
+      "AIC": 3647427.216673544,
+      "BIC": 3647630.6519653914,
+      "var_municipio": 2121.8046352567876,
+      "var_residual": 3526.978724817607,
+      "ICC_ajustado": 0.37562152768217394
+    },
+    "completo": {
+      "logLik": -1823693.51059372,
+      "AIC": 3647429.02118744,
+      "BIC": 3647653.870720534,
+      "var_municipio": 2120.6378019386557,
+      "var_residual": 3526.980589186085,
+      "ICC_ajustado": 0.3754924031820649
+    },
+    "diferenca_AIC_completo_menos_reduzido": 1.8045138958841562,
+    "diferenca_BIC_completo_menos_reduzido": 23.218755142763257,
+    "reducao_var_municipio_absoluta": 1.1668333181319213,
+    "reducao_var_municipio_percentual": 0.0549924954797126,
+    "diferenca_ICC_ajustado_completo_menos_reduzido": -0.00012912450010904575,
+    "aviso": "LR testa contribuição conjunta dos coeficientes; variação da variância municipal é descritiva, não fração causal explicada pelos índices."
+  }
+}

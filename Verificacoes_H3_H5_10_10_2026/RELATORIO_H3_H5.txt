@@ -1,0 +1,24 @@
+﻿VERIFICAÇÕES H3 E ANTIGA H5 — PNCP 08/10/2026
+Base: C:\Users\jviei\Downloads\Verificacao.hipoteses_10.10.2026\Dados.contratacoes.Uniao.Munic_conc.pregao_2022.2025_08.10.2026_corrigida.xlsx
+Amostra: 330,090 contratações; 4,885 municípios
+
+H3 — TESTE CONJUNTO DE REGIÃO (OLS CLUSTERIZADO)
+H0: coeficientes de Centro-Oeste, Nordeste, Norte e Sudeste = 0, simultaneamente.
+Wald Chi2(4) = 4.225935; p assintótico = 0.376291511
+F Wald(4,4884) = 1.056484; p F aproximado = 0.376414442
+Rejeição da H0 indica associação regional conjunta nesta especificação, mesmo que dummies isoladas não sejam significativas.
+
+ANTIGA H5 — CONTRIBUIÇÃO INCREMENTAL DOS DOIS ÍNDICES (ML ANINHADO)
+Modelo reduzido: ano + pregão + região + faixa + PIBpc log(z) + IDH(z).
+Modelo completo: reduzido + i_GeM.INCT(z) + i_GM.CFA(z).
+LR Chi2(2) = 2.195486; p = 0.333623205
+AIC reduzido = 3647427.2167; AIC completo = 3647429.0212; delta = 1.8045
+BIC reduzido = 3647630.6520; BIC completo = 3647653.8707; delta = 23.2188
+Variância municipal reduzido = 2121.804635; completo = 2120.637802
+Redução relativa da variância municipal = 0.0550%
+ICC ajustado reduzido = 0.375622; completo = 0.375492
+Não interpretar variação da variância como porcentagem causalmente explicada pelos indicadores.
+
+ATENÇÃO: H3 e H5 usam a MESMA amostra municipal, os MESMOS controles e a MESMA padronização do script principal.
+Os modelos multinível comparados são ambos ML (e não REML).
+A interpretação depende dos pressupostos do modelo de intercepto aleatório.
